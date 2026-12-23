@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité · MyDashboard</title>
+<meta name="description" content="Quelles données l'application Android MyDashboard utilise, où elles vont et comment les supprimer.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Règles de confidentialité</h1>
+<p class="intro">Application Android MyDashboard. Mise à jour le 23 décembre 2026.</p>
+</header>
+<main>
+<p>MyDashboard est une application personnelle, à usage privé. Elle n'a pas de serveur à elle, pas de publicité et pas d'outil de mesure d'audience. Aucune donnée n'est vendue.</p>
+
+<h2>Google Tasks</h2>
+<p>Si vous reliez votre compte Google, l'application demande l'accès à vos tâches (autorisation <code>https://www.googleapis.com/auth/tasks</code>).</p>
+<ul>
+<li><strong>Utilisation :</strong> afficher vos listes et vos tâches, et créer, modifier ou cocher une tâche quand vous le demandez.</li>
+<li><strong>Conservation :</strong> une copie des listes et des tâches en cours reste sur votre téléphone, pour les lire sans connexion. L'autorisation est gérée par les services Google Play. L'application ne garde ni votre mot de passe ni de jeton d'accès.</li>
+<li><strong>Partage :</strong> les échanges se font directement entre votre téléphone et Google. Si une tâche a été créée à partir d'une action proposée par votre agent, celui-ci apprend que l'action est devenue une tâche, puis qu'elle est faite. Vos autres tâches ne lui sont pas envoyées.</li>
+</ul>
+<p>L'utilisation des informations reçues des API Google respecte les <a href="https://developers.google.com/terms/api-services-user-data-policy">règles de Google sur les données utilisateur des services API</a>, y compris les exigences d'utilisation limitée. Ces données ne servent ni à la publicité, ni à entraîner des modèles d'intelligence artificielle.</p>
+
+<h2>Dossier Google Drive</h2>
+<p>Vous choisissez un seul dossier avec le sélecteur de fichiers d'Android. L'application y lit les fichiers préparés pour elle, comme le brief du jour, et y enregistre vos réponses. Elle n'a pas accès au reste de votre Drive. Les fichiers passent par l'application Google Drive de votre téléphone.</p>
+
+<h2>Position et météo</h2>
+<p>Si vous l'autorisez, l'application utilise la position du téléphone pour afficher la météo.</p>
+<ul>
+<li>La position, arrondie à environ un kilomètre, est envoyée au service météo <a href="https://open-meteo.com/en/terms">Open-Meteo</a>, sans votre nom ni votre compte.</li>
+<li>Le service d'adresses d'Android reçoit la position pour trouver le nom de la ville.</li>
+<li>Le nom de la ville est ajouté à vos réponses, donc transmis à votre agent si vous en avez relié un, et enregistré dans votre dossier Drive.</li>
+</ul>
+
+<h2>Réponses envoyées à votre agent</h2>
+<p>L'agent est le service que vous choisissez pour préparer votre brief. Si vous indiquez son adresse dans les réglages, l'application lui envoie par connexion chiffrée vos réponses aux questions, vos demandes et corrections, les actions faites ou reportées, vos avis sur les articles et le nom de la ville. Ce service traite ces données selon ses propres règles. Sans adresse, rien ne lui est envoyé directement, mais il peut lire vos réponses dans le dossier Drive si vous lui en avez donné l'accès.</p>
+
+<h2>Ce qui reste sur le téléphone</h2>
+<p>L'application y garde une copie du brief, de la météo, de vos réponses et de vos tâches. L'adresse et la clé de l'agent y sont chiffrées. Ces données sont exclues des sauvegardes automatiques d'Android.</p>
+
+<h2>Retirer un accès ou supprimer vos données</h2>
+<ul>
+<li><strong>Google Tasks :</strong> dans les réglages de l'application, « Ne plus relier » efface la copie de vos tâches. Pour retirer aussi l'autorisation, ouvrez <a href="https://myaccount.google.com/connections">les connexions de votre compte Google</a>.</li>
+<li><strong>Position et notifications :</strong> dans les autorisations de l'application, sur Android.</li>
+<li><strong>Agent :</strong> « Ne plus envoyer », dans les réglages, arrête les envois directs. Pour les données déjà reçues, adressez-vous à ce service.</li>
+<li><strong>Téléphone :</strong> désinstaller l'application efface tout ce qu'elle y gardait.</li>
+<li><strong>Drive :</strong> les fichiers du dossier restent à vous et se suppriment depuis Google Drive.</li>
+</ul>
+
+<h2>Changements et contact</h2>
+<p>Cette page est mise à jour si l'application change sa façon d'utiliser les données. Pour une question, <a href="https://github.com/benthofactory/benthofactory.github.io/issues">ouvrez une demande sur GitHub</a>, sans y écrire d'information personnelle : ces demandes sont publiques.</p>
+
+<h2 lang="en">Summary in English</h2>
+<p lang="en">MyDashboard is a personal Android app with no server, ads or analytics. With your permission, it accesses Google Tasks to show, create, edit and complete your tasks. A copy stays on your phone. Your agent is only told when an action it suggested becomes a task and when that task is done; other tasks are not sent to it. The app's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. You can revoke access at any time in <a href="https://myaccount.google.com/connections">your Google Account</a>.</p>
+</main>
+<footer><a href="./">MyDashboard</a> · Confidentialité</footer>
+</body>
+</html>
