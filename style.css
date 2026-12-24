@@ -7,5 +7,6 @@ h1{font-size:2rem;line-height:1.2;margin:0 0 8px;color:var(--marine)}
 h2{font-size:1.2rem;line-height:1.3;margin:32px 0 8px;color:var(--marine)}
 p,ul{margin:0 0 12px}ul{padding-left:22px}li{margin-bottom:8px}
 .intro{font-size:1.1rem;color:var(--gris)}
-a{color:#2f4fb5;overflow-wrap:anywhere}
+a{color:#2f4fb5}
+a,code{overflow-wrap:anywhere}
 footer{margin-top:40px;padding-top:16px;padding-bottom:40px;border-top:1px solid var(--trait);color:var(--gris);font-size:.95rem}
