@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité · HomeTower</title>
+<meta name="description" content="Quelles données l'application Android HomeTower utilise, où elles vont et comment les supprimer.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+<h1>Règles de confidentialité</h1>
+<p class="intro">Application Android HomeTower. Mise à jour le 24 décembre 2026.</p>
+</header>
+<main>
+<p>HomeTower est une application personnelle, à usage privé. Elle n'a pas de serveur à elle, pas de publicité et pas d'outil de mesure d'audience. Aucune donnée n'est vendue. Son développeur ne reçoit aucune donnée automatiquement.</p>
+
+<h2>Compte Google</h2>
+<ul>
+<li><strong>Données reçues :</strong> votre nom, votre adresse e-mail et votre identifiant de compte Google.</li>
+<li><strong>Utilisation :</strong> vous identifier à l'ouverture de l'application, et éviter qu'un autre compte utilise vos connexions sur le même téléphone.</li>
+<li><strong>Conservation :</strong> ces informations restent sur votre téléphone. L'application ne garde ni votre mot de passe ni de jeton d'accès Google.</li>
+<li><strong>Partage :</strong> aucun. L'application ne demande aucun accès à vos mails, vos agendas, vos fichiers ou vos autres données Google.</li>
+</ul>
+
+<h2>Comptes Somfy, Nuki et Xiaomi</h2>
+<p>Si vous reliez ces comptes, l'application communique directement, par connexion chiffrée, avec les services de Somfy (TaHoma et Somfy Protect), de Nuki et de Xiaomi. Elle y lit l'état de vos équipements et leur envoie vos commandes. Chaque service traite ces données selon ses propres règles.</p>
+<ul>
+<li>Les identifiants Somfy et le jeton Nuki sont gardés dans l'espace privé de l'application, sur votre téléphone. Le mot de passe Xiaomi n'est pas gardé : seule la session l'est.</li>
+<li>Pour connaître les fonctions du robot, l'application envoie son modèle au site public miot-spec.org.</li>
+</ul>
+
+<h2>Caméras et photos</h2>
+<p>Les images des caméras arrivent de Somfy et sont affichées en direct. L'application n'enregistre pas de vidéo. Pour établir la connexion, elle interroge un serveur technique de Google (STUN), qui voit l'adresse Internet de votre téléphone. Une photo est prise seulement quand vous le demandez. Elle reste dans l'application jusqu'à ce que vous la supprimiez, ou que vous la téléchargiez dans la galerie.</p>
+
+<h2>Position et plan de la maison</h2>
+<p>L'application demande la position du téléphone seulement si vous touchez « Utiliser ma position » en créant un plan. L'adresse que vous cherchez et la zone affichée sont envoyées aux services publics de cartographie de l'IGN, pour montrer la vue aérienne et le cadastre. Le plan reste sur votre téléphone.</p>
+
+<h2>Alertes et historique</h2>
+<p>Si vous activez les alertes, l'application reste reliée à vos services quand elle est fermée, pour vous prévenir d'un événement. L'historique est gardé sur votre téléphone.</p>
+
+<h2>Signaler un problème</h2>
+<p>Quand vous envoyez vous-même un signalement, votre description et un rapport technique sont transmis à Claude, un service d'Anthropic, si vous avez relié cette fonction. Les mots de passe, jetons, adresses e-mail et positions reconnus sont masqués avant l'envoi. Sans votre action, rien n'est envoyé.</p>
+
+<h2>Partage des réglages</h2>
+<p>Vous pouvez exporter vos réglages pour un autre téléphone. L'export est chiffré avec un code affiché dans l'application, et vous choisissez où l'envoyer.</p>
+
+<h2>Retirer un accès ou supprimer vos données</h2>
+<ul>
+<li><strong>Google :</strong> « Se déconnecter », dans les réglages de l'application. Pour retirer aussi l'autorisation, ouvrez <a href="https://myaccount.google.com/connections">les connexions de votre compte Google</a>.</li>
+<li><strong>Somfy, Nuki et Xiaomi :</strong> « Déconnecter » pour chaque compte, ou « Tout déconnecter », dans les réglages.</li>
+<li><strong>Tout effacer :</strong> effacez les données de l'application dans les réglages d'Android, ou désinstallez-la. Les photos et les exports enregistrés ailleurs sur le téléphone restent à supprimer vous-même.</li>
+</ul>
+<p>Les données de l'application sont exclues des sauvegardes automatiques d'Android.</p>
+
+<h2>Changements et contact</h2>
+<p>Cette page est mise à jour si l'application change sa façon d'utiliser les données. Pour une question, <a href="https://github.com/benthofactory/benthofactory.github.io/issues">ouvrez une demande sur GitHub</a>, sans y écrire d'information personnelle : ces demandes sont publiques.</p>
+
+<h2 lang="en">Summary in English</h2>
+<p lang="en">HomeTower is a personal Android app with no server, ads or analytics. Google Sign-In provides your name, email address and Google account ID, used only to identify you and kept on your phone. The app requests no other Google data. If you connect them, it talks directly to Somfy, Nuki and Xiaomi to show and control your devices; credentials stay in the app's private storage. Location is used only when you ask for it while drawing a home plan. Map searches go to the French mapping agency IGN. Problem reports are sent to Claude, an Anthropic service, only when you send one. To delete your data, disconnect your accounts in the settings, clear the app's data or uninstall it. You can revoke Google access in <a href="https://myaccount.google.com/connections">your Google Account</a>.</p>
+</main>
+<footer><a href="./">HomeTower</a> · Confidentialité</footer>
+</body>
+</html>
