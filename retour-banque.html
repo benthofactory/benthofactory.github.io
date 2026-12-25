@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Retour vers MyDashboard</title>
+<link rel="stylesheet" href="style.css">
+<style>.bouton{display:inline-block;padding:12px 20px;border-radius:8px;background:var(--marine);color:#fff;text-decoration:none}</style>
+</head>
+<body>
+<header>
+<h1>Retour vers MyDashboard</h1>
+<p class="intro" id="message">Cette page ramène à l'application après l'accord donné à la banque.</p>
+</header>
+<main>
+<p id="ouvrir" hidden><a class="bouton" id="lien">Ouvrir MyDashboard</a></p>
+<p>Cette page ne garde rien. Elle transmet seulement à l'application la réponse reçue.</p>
+</main>
+<footer><a href="./">MyDashboard</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="conditions.html">Conditions</a></footer>
+<script>
+(function () {
+  var recu = new URLSearchParams(location.search), garde = new URLSearchParams();
+  ["code", "state", "error"].forEach(function (nom) { if (recu.get(nom)) garde.set(nom, recu.get(nom)); });
+  if (!garde.get("state")) return;
+  // Le code ne sert qu'une fois : il ne reste pas dans l'historique du navigateur.
+  history.replaceState(null, "", location.pathname);
+  var adresse = "intent://retour-banque?" + garde.toString() + "#Intent;scheme=mydashboard;package=fr.benthofactory.mydashboard;end";
+  document.getElementById("lien").href = adresse;
+  document.getElementById("ouvrir").hidden = false;
+  document.getElementById("message").textContent = "Si l'application ne s'ouvre pas toute seule, touchez le bouton.";
+  location.href = adresse;
+})();
+</script>
+</body>
+</html>
